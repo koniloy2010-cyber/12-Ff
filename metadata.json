@@ -1,0 +1,6 @@
+{
+  "name": "XKB VPN MIC",
+  "description": "Rootless modular audio hook framework, real-time NDK/JNI DSP engine, AIDL IPC service, and staged compatibility tester for authorized virtualization environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

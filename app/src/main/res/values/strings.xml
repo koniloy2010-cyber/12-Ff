@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">XKB VPN MIC</string>
+    <string name="app_subtitle">Rootless Audio Hook Engine</string>
+    <string name="target_package">com.imo.android.imoim</string>
+    <string name="notification_channel_name">XKB Audio Engine</string>
+    <string name="notification_channel_desc">Local real-time audio processing status (no recording, no network)</string>
+    <string name="notification_title">XKB Audio Engine Active</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_action_bypass">Toggle Bypass</string>
+    <string name="tab_engine">Engine</string>
+    <string name="tab_status">Hook Status</string>
+    <string name="tab_tests">Tests</string>
+    <string name="tab_compat">IMO / Compat</string>
+    <string name="action_start_engine">Start Engine</string>
+    <string name="action_stop_engine">Stop Engine</string>
+    <string name="action_reset_defaults">Reset to 20</string>
+    <string name="action_run_stage">Run Stage</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="mic_permission_needed">Microphone permission is required for live owned-app audio capture tests.</string>
+    <string name="creator_label">XKB</string>
+</resources>
